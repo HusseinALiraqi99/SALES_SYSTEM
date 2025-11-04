@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:sales_system/screen/List%20of%20saved%20products.dart';
 import '../database/app_db.dart';
 import '../model/product.dart';
 
@@ -29,7 +30,11 @@ class _AddProductPageState extends State<AddProductPage> {
       const SnackBar(content: Text('تم حفظ المنتج بنجاح ✅')),
     );
 
-    Navigator.pop(context);
+    Navigator.pushReplacement(
+  context,
+  MaterialPageRoute(builder: (_) => const Listofsavedproducts()),
+);
+
   }
 
   @override
